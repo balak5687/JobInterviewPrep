@@ -1,0 +1,26 @@
+Job Search Strategy - Senior Roles with Visa Sponsorship
+================================================================================
+
+Target Companies:
+  Google - Dublin, IE
+  Meta - Dublin, IE
+  Amazon - Dublin, IE
+  Microsoft - Dublin, IE
+  Stripe - Dublin, IE
+  Indeed - Dublin, IE
+  Workday - Dublin, IE
+  Salesforce - Dublin, IE
+  HubSpot - Dublin, IE
+  LinkedIn - Dublin, IE
+  Google - London, UK
+  Meta - London, UK
+  Amazon - London, UK
+  Microsoft - London, UK
+  Bloomberg - London, UK
+  JPMorgan - London, UK
+  Goldman Sachs - London, UK
+  Revolut - London, UK
+  Monzo - London, UK
+  Deliveroo - London, UK
+
+Generated: 2026-04-05 03:42:22.195026
